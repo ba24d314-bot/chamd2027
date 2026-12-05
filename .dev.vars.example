@@ -1,0 +1,7 @@
+# Локал туршилтын орчны хувьсагчийн жишээ (.dev.vars нэрээр хуулж ашиглана)
+# Production дээр Cloudflare Pages -> Settings -> Variables and secrets (Secret) хэсэгт оруулна.
+
+WIRE_SECRET_KEY="sk_live_YOUR_LIVE_SECRET_KEY"
+WIRE_API_URL="https://api.wire.mn/v1"
+# Сонголттой (Wire webhook бүртгэвэл):
+WIRE_WEBHOOK_SECRET="whsec_OPTIONAL"
