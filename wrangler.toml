@@ -5,4 +5,4 @@ compatibility_date = "2026-01-01"
 # Cloudflare Dashboard дээр ORDERS_KV болон WIRE_SECRET_KEY тохируулна
 [[kv_namespaces]]
 binding = "ORDERS_KV"
-id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+id = "fb3d9ff5502d4928bee6f46f1fc50621"
