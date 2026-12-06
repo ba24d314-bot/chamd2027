@@ -227,10 +227,9 @@ function privacy(confirm=false){
 }
 
 async function shareResult(){
- if(!last)return;const r=last.result,text=byId.get(last.tool).title+'
-'+r.title+'
-'+r.text+'
-'+r.next;
+ if(!last)return;const r=last.result,text=byId.get(last.tool).title+'\n'+r.title+'\n'+r.text+'\n'+r.next;
+ if(navigator.share){try{await navigator.share({title:'CHAMD2027',text});}catch(e){if(e.name!=='AbortError')await copyText(text);}}else await copyText(text);
+}
  if(navigator.share){try{await navigator.share({title:'CHAMD2027',text});}catch(e){if(e.name!=='AbortError')await copyText(text);}}else await copyText(text);
 }
 
