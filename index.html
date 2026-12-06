@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHAMD2027 — Таны 2027 оны нууц код · 22 Арканы Матриц, Таро ба Орд</title>
+  <meta name="description" content="Төрсөн огноон дээр суурилсан 22 арканы хувь заяаны матриц, 12 ордны 2027 оны зурхай, Таро мэргэ болон хосын нийцлийн бүрэн архив.">
+  <meta name="theme-color" content="#050507">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/atlas.css">
+</head>
+<body>
+  <a href="#main" class="skip">Үндсэн хэсэг рүү очих</a>
+
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a href="#" class="brand" aria-label="CHAMD2027 Нүүр">
+        <span class="brand-sigil" aria-hidden="true"><span>✦</span></span>
+        <span class="brand-name">CHAMD2027</span>
+      </a>
+
+      <nav aria-label="Үндсэн цэс">
+        <a href="#catalog-title">Хэрэгслүүд</a>
+        <a href="#sample-read">Жишээ</a>
+        <a href="#trust-strip">Сэтгэгдэл</a>
+        <a href="#plans">Багцууд</a>
+        <a href="#help">Тусламж</a>
+      </nav>
+
+      <div class="mast-actions">
+        <span class="year-pill">Архив · 2027</span>
+        <button type="button" class="head-book" data-action="notebook">
+          <span data-icon="bookmark" aria-hidden="true"></span>
+          <span>Миний дэвтэр</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="celestial-field" aria-hidden="true">
+        <svg class="archive-sky" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+          <g class="star-layer layer-1" fill="#f8ecd0">
+            <circle cx="140" cy="110" r="1.4"/><circle cx="320" cy="70" r="1"/><circle cx="510" cy="140" r="1.6"/>
+            <circle cx="780" cy="95" r="1.2"/><circle cx="960" cy="160" r="1.5"/><circle cx="1090" cy="80" r="1"/>
+            <circle cx="210" cy="340" r="1.2"/><circle cx="890" cy="390" r="1.4"/><circle cx="1040" cy="290" r="1.1"/>
+          </g>
+          <g class="star-layer layer-2" fill="#c8a253">
+            <circle cx="260" cy="190" r="1.3"/><circle cx="440" cy="60" r="1.1"/><circle cx="670" cy="115" r="1.5"/>
+            <circle cx="840" cy="220" r="1"/><circle cx="115" cy="260" r="1.4"/><circle cx="990" cy="430" r="1.2"/>
+          </g>
+        </svg>
+        <svg class="astrolabe-bg" viewBox="0 0 600 600" fill="none" stroke="currentColor">
+          <circle cx="300" cy="300" r="285" stroke-width="0.7" stroke-dasharray="3 6"/>
+          <circle cx="300" cy="300" r="245" stroke-width="0.9"/>
+          <circle cx="300" cy="300" r="190" stroke-width="0.6" stroke-dasharray="8 8"/>
+          <polygon points="300,55 545,300 300,545 55,300" stroke-width="0.8"/>
+          <rect x="127" y="127" width="346" height="346" stroke-width="0.8"/>
+          <line x1="300" y1="15" x2="300" y2="585" stroke-width="0.5"/>
+          <line x1="15" y1="300" x2="585" y2="300" stroke-width="0.5"/>
+        </svg>
+      </div>
+
+      <div class="wrap hero-inner">
+        <p class="eyebrow">22 Арканы Октаграмм · Орд ба Таро · Хувийн Архив</p>
+        <h1>Таны 2027 оны<br><em>нууц код</em></h1>
+        <p class="hero-intro">
+          Төрсөн огноон дээр тань кодлогдсон 22 арканы матриц, ордны 2027 оны зурхайн чиглэл болон хосын энергийн нийцлийг хоромхон зуур нээж уншаарай.
+        </p>
+
+        <div class="entry-card ornament">
+          <div class="mode-switch" role="group" aria-label="Тооцооллын төрөл">
+            <button type="button" class="mode-btn" data-entry-mode="matrix" aria-pressed="true">
+              <span>✦</span> Хувийн матриц + Орд
+            </button>
+            <button type="button" class="mode-btn" data-entry-mode="couple" aria-pressed="false">
+              <span>◈</span> Хосын нийцэл 2027
+            </button>
+          </div>
+
+          <form id="entry-form" novalidate>
+            <div class="entry-grid">
+              <label>
+                Таны нэр <small>(заавал биш)</small>
+                <input type="text" id="entry-name" name="name" maxlength="64" placeholder="Жишээ: Анужин">
+              </label>
+              <label>
+                Таны төрсөн огноо
+                <input type="date" id="entry-dob" name="dob" min="0001-01-01" required>
+              </label>
+            </div>
+
+            <div class="entry-grid partner-fields" id="entry-partner" hidden>
+              <label>
+                Хосын нэр <small>(заавал биш)</small>
+                <input type="text" id="entry-name2" name="name2" maxlength="64" placeholder="Жишээ: Тэмүүлэн" disabled>
+              </label>
+              <label>
+                Хосын төрсөн огноо
+                <input type="date" id="entry-dob2" name="dob2" min="0001-01-01" disabled>
+              </label>
+            </div>
+
+            <div id="entry-error" class="error-slot" role="alert" style="margin-top:12px;"></div>
+
+            <button type="submit" id="entry-submit" class="button primary entry-submit">
+              Матриц ба Ордоо үнэгүй нээх
+            </button>
+          </form>
+
+          <div class="sample-row">
+            <span>Шууд турших:</span>
+            <button type="button" data-entry-example="matrix">Хувийн жишээ</button>
+            <button type="button" data-entry-example="couple">Хосын жишээ</button>
+            <button type="button" data-action="open-tarot">✦ Таро сугалах</button>
+            <button type="button" data-action="open-zodiac">♈ Орд шалгах</button>
+          </div>
+        </div>
+
+        <button type="button" class="text-button hero-read" data-action="sample">
+          <span data-icon="book" aria-hidden="true"></span>
+          <span>Бүрэн тайлангийн жишээ хуудсуудаас унших →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- INLINE RESULT SECTION -->
+    <section id="entry-result" class="wrap entry-result" hidden aria-live="polite"></section>
+
+    <!-- FREE TOOLS CATALOG -->
+    <section class="section discover wrap" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Үнэгүй судлах сан</p>
+          <h2 id="catalog-title">Өөрийгөө таних <em>хэрэгслүүд</em></h2>
+        </div>
+        <label class="search">
+          <span data-icon="search" aria-hidden="true"></span>
+          <span class="sr">Хэрэгсэл хайх</span>
+          <input type="search" id="search" placeholder="Хайх (жишээ: мөнгө, хайр)…">
+        </label>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="Ангилал"></div>
+      <p class="result-count" id="result-count"></p>
+      <div class="tool-grid" id="catalog"></div>
+      <div class="more-line">
+        <button type="button" class="button outline" id="show-more" hidden>Бүх хэрэгслийг харах</button>
+      </div>
+    </section>
+
+    <!-- SAMPLE ARCHIVE PREVIEW -->
+    <section id="sample-read" class="sample">
+      <div class="wrap sample-inner">
+        <div class="book-stage">
+          <div class="book-cover ornament">
+            <span class="cover-brand">CHAMD<span>2027</span></span>
+            <span class="cover-title">Хувийн<br><em>Архив</em></span>
+            <div class="cover-diagram" id="sample-diagram" aria-hidden="true"></div>
+            <span class="cover-foot">22 Аркан · Орд · Таро</span>
+          </div>
+        </div>
+        <div class="sample-text">
+          <p class="kicker">Дотор нь юу байгаа вэ?</p>
+          <h2>Тайлангийн <em>бүтэц</em><br>ба гүнзгий тайлал</h2>
+          <p>
+            Төлбөртэй бүрэн архивт таны хувийн төв аркан, санхүүгийн суваг, харилцааны сүүдэр, 12 ордны 2027 оны зурхайн хэмнэл, сар бүрийн Таро зураглал болон таны хувийн асуултын хариулт багтана.
+          </p>
+          <div class="buttons">
+            <button type="button" class="button primary" data-action="sample">Жишээ тайлан унших</button>
+            <button type="button" class="button outline" data-action="open-tarot">Өдрийн Таро татах</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING PLANS (Trust section mounts right before this via JS) -->
+    <section id="plans" class="section wrap" aria-labelledby="plans-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Нэг удаагийн төлбөр · QPay</p>
+          <h2 id="plans-title">2027 оны бүрэн <em>архив</em></h2>
+        </div>
+        <p class="section-note">QPay-ээр төлмөгц шууд нээгдэж, PDF болон Story PNG хэлбэрээр хадгалагдана.</p>
+      </div>
+
+      <div class="plan-grid" id="plan-grid"></div>
+
+      <div class="recover-link">
+        <button type="button" class="text-button" data-action="restore">
+          Өмнө нь төлбөр төлсөн үү? Захиалгын дугаараар тайлангаа сэргээх →
+        </button>
+      </div>
+    </section>
+
+    <!-- FAQ & HELP -->
+    <section id="help" class="help">
+      <div class="wrap help-inner">
+        <div>
+          <p class="kicker">Түгээмэл асуулт</p>
+          <h2>Хэрхэн<br><em>ажилладаг</em> вэ?</h2>
+          <p class="section-note" style="margin-top:12px;">
+            Бүх тооцоолол таны төрсөн огнооны 22 арканы октаграмм болон зурхайн алгоритмаар автоматаар боловсруулагдана.
+          </p>
+          <div id="official-support"></div>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary>QPay төлбөр төлсний дараа тайлан хэрхэн нээгдэх вэ?</summary>
+            <p>QR код уншуулах эсвэл банкны аппаар шилжүүлэг хиймэгц Wire.mn систем автоматаар баталгаажуулж, 2-3 секундын дотор таны бүрэн тайлан дэлгэц дээр нээгдэнэ.</p>
+          </details>
+          <details>
+            <summary>Тайлангаа дараа нь дахин унших боломжтой юу?</summary>
+            <p>Тийм. Төлбөр төлөхөд үүсэх <code>CH27-...</code> захиалгын дугаараа хадгалж авснаар 30 хоногийн дотор дурын төхөөрөмжөөс сэргээж унших боломжтой. Мөн шууд A4 PDF болон зураг хэлбэрээр татаж авч болно.</p>
+          </details>
+          <details>
+            <summary>VIP Бүтэн багцад юу юу багтсан бэ?</summary>
+            <p>Хувийн бүрэн матриц, төрсөн ордны 2027 оны зурхай, 12 сарын нарийвчилсан төлөвлөгөө, хосын нийцлийн тайлан, 12 сарын Таро дэлгэмэл болон өөрийн 5 асуултад тусгай тайлбар авах эрх багтана.</p>
+          </details>
+          <details>
+            <summary>Миний оруулсан төрсөн огноо, мэдээлэл аюулгүй юу?</summary>
+            <p>Таны мэдээлэл гуравдагч этгээдэд дамжихгүй. Үнэгүй тооцооллууд зөвхөн таны хөтөч дээр боловсруулагдах бөгөөд та хүссэн үедээ «Мэдээлэл удирдах» хэсгээс устгах боломжтой.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div>
+        <a href="#" class="brand">
+          <span class="brand-sigil" aria-hidden="true"><span>✦</span></span>
+          <span class="brand-name">CHAMD2027</span>
+        </a>
+        <span class="subtle">© 2027 Хувийн Архив</span>
+      </div>
+      <div>
+        <button type="button" data-action="open-tarot">Таро сугалах</button>
+        <button type="button" data-action="open-zodiac">Орд шалгах</button>
+        <button type="button" data-action="restore">Захиалга сэргээх</button>
+        <button type="button" data-action="privacy">Мэдээлэл удирдах</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DIALOG -->
+  <dialog id="panel" aria-labelledby="dialog-title">
+    <div class="dialog-shell ornament">
+      <div class="dialog-head">
+        <div>
+          <p class="kicker" id="dialog-kicker"></p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button type="button" class="icon-button" data-close aria-label="Хаах">×</button>
+      </div>
+      <div id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="print-area" aria-hidden="true"></div>
+
+  <script type="module" src="./assets/app.mjs"></script>
+</body>
+</html>
